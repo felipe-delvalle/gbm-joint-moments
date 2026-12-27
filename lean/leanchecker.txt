@@ -1,0 +1,11 @@
+Statements.Headline exit=0
+GbmTwin.Plateau exit=0
+GbmTwin.Gaussian exit=0
+GbmTwin.Brownian exit=0
+GbmTwin.Product exit=0
+GbmTwin.Twin exit=0
+GbmTwin.Laws exit=0
+GbmTwin.Lengths exit=0
+GbmTwin.NotMartingale exit=0
+GbmTwin.Main exit=0
+./twin_lean_check.sh  21.26s user 73.85s system 99% cpu 1:35.35 total

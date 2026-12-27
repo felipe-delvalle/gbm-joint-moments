@@ -1,0 +1,39 @@
+'GbmTwin.plateauLemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.gaussianIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.finiteTruncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.explicitTwin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.lengthsExist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.unconditionalTwin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.familyDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.twinNotMartingale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.exists_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.exists_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_sign_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.indep_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_prod_sgn_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.ae_eventually_sgn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_Zprod_mul_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.ae_Zprod_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_Zprod_mul_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.moments_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.isProbabilityMeasure_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.eps_eq_of_fdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.twin_not_gbm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.lengthsOK_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.exists_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_sign_exp_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.integral_last_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.twin_not_martingale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.exists_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GbmTwin.exists_preBrownian' depends on axioms: [propext, Classical.choice, Quot.sound]
+plateauLemma : Statements.PlateauLemma
+@gaussianIdentity : Statements.GaussianIdentity
+@finiteTruncation : Statements.FiniteTruncation
+@explicitTwin : Statements.ExplicitTwin
+lengthsExist : Statements.LengthsExist
+@answer : Statements.Answer
+unconditionalTwin : Statements.UnconditionalTwin
+@familyDistinct : Statements.FamilyDistinct
+@twinNotMartingale : Statements.TwinNotMartingale
